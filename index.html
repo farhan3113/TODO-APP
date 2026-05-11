@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="heading">
+        <img src="icons/checklist.png" alt="icon" />
+        <h2>TO-DO / NOTES APP</h2>
+      </div>
+      <p>A simple and Beautiful task manager to help you stay organized</p>
+      <form action="">
+        <div class="task-contain">
+          <div class="myTask">
+            <img src="icons/menu.png" alt="icon" />
+            <h3>My Tasks</h3>
+          </div>
+
+          <div class="input-box">
+            <input type="text" placeholder="Enter your Task..." />
+            <button type="button">Add Task</button>
+          </div>
+
+          <div class="task">
+            <div class="">
+              <button type="button" id="All">All</button>
+              <button type="button" id="Pending">pending</button>
+              <button type="button" id="Completed">Completed</button>
+            </div>
+            <span class="clearAll"
+              ><img src="icons/delete.png" alt="icon" />Clear All</span
+            >
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
